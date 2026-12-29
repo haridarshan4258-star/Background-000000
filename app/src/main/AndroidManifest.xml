@@ -1,7 +1,4 @@
-
-<?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-
     <application
         android:allowBackup="false"
         android:label="Infinity Black"
@@ -9,7 +6,7 @@
         android:supportsRtl="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.infinityblack.app.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -18,7 +15,5 @@
             </intent-filter>
 
         </activity>
-
     </application>
-
 </manifest>
